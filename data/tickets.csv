@@ -1,0 +1,9 @@
+ticket_id,account_name,category,priority,status,opened_hours_ago,sla_hours,owner
+SLA-001,Alfa Cloud,erro fiscal,high,open,18,12,Ana Lima
+SLA-002,Boreal Analytics,duvida operacional,medium,open,5,24,Carlos Nunes
+SLA-003,Cobalto Commerce,integracao api,critical,open,10,8,Ana Lima
+SLA-004,Delta Services,acesso,low,closed,4,24,Marina Costa
+SLA-005,Elo Platform,instabilidade,critical,open,7,6,Carlos Nunes
+SLA-006,Futura Labs,relatorio,medium,open,30,24,Marina Costa
+SLA-007,Granito Pay,pagamento,high,open,14,12,Ana Lima
+SLA-008,Helix Supply,parametrizacao,low,open,8,48,Carlos Nunes

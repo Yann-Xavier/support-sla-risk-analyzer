@@ -1,0 +1,13 @@
+# Sistema operacional
+Thumbs.db
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Relatorios gerados
+reports/
